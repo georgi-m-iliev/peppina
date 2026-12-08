@@ -1,0 +1,133 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "hOn акаунт",
+        "description": "Имейлът и паролата, които използвате в приложението hOn.",
+        "data": {
+          "email": "Имейл",
+          "password": "Парола"
+        }
+      },
+      "reauth_confirm": {
+        "title": "hOn парола",
+        "description": "hOn вече не приема запазената парола за {email}. Въведете тази, която използвате в приложението hOn сега.",
+        "data": {
+          "password": "Парола"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "hOn отхвърли тези данни за вход.",
+      "cannot_connect": "Неуспешна връзка с hOn, опитайте отново по-късно."
+    },
+    "abort": {
+      "already_configured": "Този hOn акаунт вече е конфигуриран.",
+      "reauth_successful": "Паролата е актуализирана, Peppina отново е в hOn."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "status": {
+        "name": "Състояние"
+      },
+      "door_status": {
+        "name": "Състояние на вратата"
+      },
+      "remote_control": {
+        "name": "Дистанционно управление"
+      },
+      "filter_cleaning_due": {
+        "name": "Нужно е почистване на филтъра"
+      },
+      "drum_cleaning_due": {
+        "name": "Нужно е почистване на барабана"
+      },
+      "drawer_cleaning_due": {
+        "name": "Нужно е почистване на чекмеджето"
+      }
+    },
+    "button": {
+      "start": {
+        "name": "Старт"
+      },
+      "stop": {
+        "name": "Стоп"
+      },
+      "cancel_delayed_start": {
+        "name": "Отмяна на отложения старт"
+      },
+      "filter_cleaning_done": {
+        "name": "Почистването на филтъра е завършено"
+      },
+      "drum_cleaning_done": {
+        "name": "Почистването на барабана е завършено"
+      },
+      "drawer_cleaning_done": {
+        "name": "Почистването на чекмеджето е завършено"
+      }
+    },
+    "datetime": {
+      "delayed_start": {
+        "name": "Отложен старт"
+      }
+    },
+    "select": {
+      "program": {
+        "name": "Програма"
+      },
+      "set_temperature": {
+        "name": "Настройка на температурата"
+      },
+      "set_spin_speed": {
+        "name": "Настройка на оборотите"
+      }
+    },
+    "sensor": {
+      "mode": {
+        "name": "Режим"
+      },
+      "program_phase": {
+        "name": "Фаза на програмата"
+      },
+      "program_name": {
+        "name": "Име на програмата"
+      },
+      "remaining_time": {
+        "name": "Оставащо време"
+      },
+      "end_time": {
+        "name": "Време на приключване"
+      },
+      "error": {
+        "name": "Грешка"
+      },
+      "temperature": {
+        "name": "Температура"
+      },
+      "spin_speed": {
+        "name": "Обороти"
+      },
+      "last_cycle_end": {
+        "name": "Край на последния цикъл"
+      },
+      "filter_cleaning": {
+        "name": "Почистване на филтъра"
+      },
+      "drum_cleaning": {
+        "name": "Почистване на барабана"
+      },
+      "drawer_cleaning": {
+        "name": "Почистване на чекмеджето"
+      }
+    }
+  },
+  "exceptions": {
+    "delayed_start_in_past": {
+      "message": "Отложеният старт трябва да е в бъдещето."
+    },
+    "no_maintenance_counter": {
+      "message": "{name}: hOn все още не е предоставил брояча {key}."
+    }
+  }
+}
